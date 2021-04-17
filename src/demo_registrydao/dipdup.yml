@@ -3,7 +3,7 @@ package: demo_registrydao
 
 database:
   kind: sqlite
-  path: db.sqlite3
+  path: registrydao.sqlite3
 
 contracts:
   registry:
