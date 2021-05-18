@@ -7,7 +7,7 @@ database:
 
 contracts:
   registry:
-    address: KT1QMdCTqzmY4QKHntV1nZEinLPU1GbxUFQu
+    address: KT1R8AZn5KG7mkbnJ5bzMuUw2isL8tMYkDVD
     typename: registry
 
 datasources:
@@ -39,5 +39,4 @@ templates:
 indexes:
   registry:
     template: registry_dao
-    values:
-      contract: registry
+    similar_to: registry
