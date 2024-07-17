@@ -13,11 +13,11 @@ from dipdup.config import WsUrl
 
 @dataclass(config=ConfigDict(extra='forbid'), kw_only=True)
 class EvmNodeDatasourceConfig(IndexDatasourceConfig):
-    """Subsquid datasource config
+    """EVM node datasource config
 
     :param kind: Always 'evm.node'
-    :param url: Ethereum node URL
-    :param ws_url: Ethereum node WebSocket URL
+    :param url: EVM node URL
+    :param ws_url: EVM node WebSocket URL
     :param http: HTTP client configuration
     :param rollback_depth: A number of blocks to store in database for rollback
     """
